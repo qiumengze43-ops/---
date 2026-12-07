@@ -1,0 +1,8 @@
+/.venv/
+/.uv-cache/
+/raw/
+/work/
+/incoming/
+/output/
+/site/materials.js
+__pycache__/

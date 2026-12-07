@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>网课观看材料</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="materials.js"></script>
+  <script defer src="preview.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <header><div class="wrap"><h1>网课观看材料</h1><p>试验设计 · 视频与原题</p></div></header>
+  <main class="wrap">
+    <p id="status" role="status">正在读取材料…</p>
+    <div id="library" hidden>
+      <nav aria-label="选片">
+        <label>课程类型 <select id="category"><option value="">全部</option></select></label>
+        <label>视频 <select id="lesson"></select></label>
+      </nav>
+      <section id="player" aria-labelledby="title">
+        <h2 id="title"></h2>
+        <p id="provenance"></p>
+        <video id="video" controls playsinline preload="metadata"></video>
+        <iframe id="embedded" title="在线视频播放器" allow="fullscreen; picture-in-picture" allowfullscreen hidden></iframe>
+        <p><a id="download" download>下载原视频</a></p>
+        <p><a id="online" target="_blank" rel="noopener noreferrer" hidden>在原网站观看 ↗</a></p>
+      </section>
+      <section aria-labelledby="questions-title">
+        <h2 id="questions-title">观看后作答</h2>
+        <p id="question-count"></p>
+        <form id="questions"></form>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

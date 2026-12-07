@@ -1,0 +1,50 @@
+[
+  {
+    "file": "relations/course-school.txt",
+    "bytes": 58353,
+    "sha256": "efc6af5cb9a1f03fa9f614f0611f2ea562e9de9dc5fb75aeeb81220a8996f6f7",
+    "url": "https://lfs.aminer.cn/misc/moocdata/data/mooccube2/relations/course-school.txt"
+  },
+  {
+    "file": "relations/course-field.json",
+    "bytes": 62687,
+    "sha256": "3397b788c5fff587ec81e00cbe316807a4b801f128c98e39492a6a377b429368",
+    "url": "https://lfs.aminer.cn/misc/moocdata/data/mooccube2/relations/course-field.json"
+  },
+  {
+    "file": "entities/school.json",
+    "bytes": 627336,
+    "sha256": "844908aabd95c8c4b7b4adb114c968a7551618cb4b8cca2495d034d94a4d5b85",
+    "url": "https://lfs.aminer.cn/misc/moocdata/data/mooccube2/entities/school.json"
+  },
+  {
+    "file": "relations/video_id-ccid.txt",
+    "bytes": 119740314,
+    "sha256": "394ff5298516d9f710acec6d666668765927c90d7e816968d1e8b4caa6358c4e",
+    "url": "https://lfs.aminer.cn/misc/moocdata/data/mooccube2/relations/video_id-ccid.txt"
+  },
+  {
+    "file": "entities/course.json",
+    "bytes": 44660123,
+    "sha256": "ed7fba469a102a825afd5369da8b4fabc1f24fc1b9a13bdec1106bec27b052fc",
+    "url": "https://lfs.aminer.cn/misc/moocdata/data/mooccube2/entities/course.json"
+  },
+  {
+    "file": "relations/exercise-problem.txt",
+    "bytes": 135124979,
+    "sha256": "273aee7255dd8ad8d8b9e69b480d0867955422ed44b0d6d6af4ccc43c170e661",
+    "url": "https://lfs.aminer.cn/misc/moocdata/data/mooccube2/relations/exercise-problem.txt"
+  },
+  {
+    "file": "entities/video.json",
+    "bytes": 608069601,
+    "sha256": "ccf4547a2fdfca775aefb9052cd046b26d222026621b7c4a2a2fb719643acf86",
+    "url": "https://lfs.aminer.cn/misc/moocdata/data/mooccube2/entities/video.json"
+  },
+  {
+    "file": "entities/problem.json",
+    "bytes": 1290278596,
+    "sha256": "49691aac699f0acd197bf48fd78bb8f4e5253aad550b30dc607c3a00c44b7977",
+    "url": "https://lfs.aminer.cn/misc/moocdata/data/mooccube2/entities/problem.json"
+  }
+]
